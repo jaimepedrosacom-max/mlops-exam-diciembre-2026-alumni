@@ -10,13 +10,12 @@ spec:
       args:
         - --model_id=mi-org/gemma-2b-finetuned
         - --backend=huggingface
-        - --dtype=float16
+        - --dtype=float32
         - --max_model_len=8192
       resources:
         limits:
           cpu: "4"
-          memory: "4Gi"
-          nvidia.com/gpu: "1"
+          memory: "12Gi"
         requests:
           cpu: "2"
-          memory: "4Gi"
+          memory: "8Gi"
